@@ -1,0 +1,5 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;15;20060101;20210725;Windsensor Classic 4.3303;Windmessung, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;15;20210726;20261217;Ultrasonic Anemometer 2D compact;Windmessung, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;10;20260907;20261027;Ultrasonic Anemometer 2D compact;Windmessung, elektr.;eor;
+generiert: 18.12.2026 --  Deutscher Wetterdienst  --

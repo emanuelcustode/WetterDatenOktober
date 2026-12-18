@@ -1,0 +1,6 @@
+Stations_ID;Stations_Name;Parameter;Von_Datum;Bis_Datum;Anzahl_Fehlwerte;Beschreibung;eor;                                                                                                              
+3136;Mühlheim/Main;RS;08.01.2026;09.01.2026;2;;eor;                                                                                                                                                     
+3136;Mühlheim/Main;RSF;08.01.2026;09.01.2026;2;;eor;                                                                                                                                                    
+3136;Mühlheim/Main;SH_TAG;01.05.2026;30.09.2026;153;Automat: Sensor von Mai bis September nicht in Betrieb;eor;                                                                                         
+3136;Mühlheim/Main;NSH_TAG;01.05.2026;30.09.2026;153;;eor;                                                                                                                                              
+generiert: 18.12.2026 --  Deutscher Wetterdienst  --                                                                                                                                                    

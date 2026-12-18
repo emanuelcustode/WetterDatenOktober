@@ -1,0 +1,14 @@
+Stations_ID;Stations_Name;Parameter;Von_Datum;Bis_Datum;Gesamt_Fehlwerte;Beschreibung;eor;                                                                                                              
+7341;Offenbach-Wetterpark;PM;16.06.2025;17.12.2026;6;Gesamt_Messzeitraum;eor;                                                                                                                           
+7341;Offenbach-Wetterpark;NM;16.06.2025;17.12.2026;4;Gesamt_Messzeitraum;eor;                                                                                                                           
+7341;Offenbach-Wetterpark;SDK;16.06.2025;17.12.2026; - ;SDK wurde nicht gemessen.;eor;                                                                                                                  
+7341;Offenbach-Wetterpark;RSK;16.06.2025;17.12.2026;3;Gesamt_Messzeitraum;eor;                                                                                                                          
+7341;Offenbach-Wetterpark;SHK_TAG;16.06.2025;17.12.2026;3;Gesamt_Messzeitraum;eor;                                                                                                                      
+Stations_ID;Stations_Name;Parameter;Von_Datum;Bis_Datum;Anzahl_Fehlwerte;Beschreibung;eor;                                                                                                              
+7341;Offenbach-Wetterpark;PM;07.09.2026;10.09.2026;4;;eor;                                                                                                                                              
+7341;Offenbach-Wetterpark;PM;16.09.2026;17.09.2026;2;;eor;                                                                                                                                              
+7341;Offenbach-Wetterpark;NM;07.09.2026;10.09.2026;4;;eor;                                                                                                                                              
+7341;Offenbach-Wetterpark;RSK;04.06.2026;04.06.2026;1;;eor;                                                                                                                                             
+7341;Offenbach-Wetterpark;RSK;30.08.2026;31.08.2026;2;;eor;                                                                                                                                             
+7341;Offenbach-Wetterpark;SHK_TAG;08.09.2026;10.09.2026;3;;eor;                                                                                                                                         
+generiert: 18.12.2026 --  Deutscher Wetterdienst  --                                                                                                                                                    

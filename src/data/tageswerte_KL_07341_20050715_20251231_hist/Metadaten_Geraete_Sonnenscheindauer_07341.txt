@@ -1,0 +1,10 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;10;20050719;20161210;SONIe Sonnenenergie-Sensor;Sonnenscheindauer, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;10;20161222;20180531;SONIe Sonnenenergie-Sensor;Sonnenscheindauer, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;10;20180607;20180801;SONIe Sonnenenergie-Sensor;Sonnenscheindauer, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;10;20180808;20180918;SONIe Sonnenenergie-Sensor e3;Sonnenscheindauer, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;10;20180924;20190722;SONIe Sonnenenergie-Sensor e2;Sonnenscheindauer, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;10;20190725;20200823;SONIe Sonnenenergie-Sensor e2;Sonnenscheindauer, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;10;20200824;20210408;SONIe Sonnenenergie-Sensor e3;Sonnenscheindauer, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;10;20210415;20240420;SONIe Sonnenenergie-Sensor e3;Sonnenscheindauer, elektr.;eor;
+generiert: 17.06.2026 --  Deutscher Wetterdienst  --

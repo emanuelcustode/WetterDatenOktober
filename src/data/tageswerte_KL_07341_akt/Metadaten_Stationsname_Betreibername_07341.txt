@@ -1,0 +1,6 @@
+Stations_ID;Stationsname;Von_Datum;Bis_Datum
+  7341;Offenbach-Wetterpark;20050622;
+
+Stations_ID;Betreibername;Von_Datum;Bis_Datum
+  7341;DWD;20050622;
+generiert: 18.12.2026 --  Deutscher Wetterdienst  --

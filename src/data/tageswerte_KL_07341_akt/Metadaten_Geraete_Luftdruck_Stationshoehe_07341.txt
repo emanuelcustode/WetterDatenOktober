@@ -1,0 +1,6 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Barometerhoehe ueber NN [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;121.17;20050718;20131013;Digitalbarometer PTB 330 (ohne Anzeige, einfach);Luftdruckmessung, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;121.17;20131014;20180923;Luftdrucksensor Vaisala PTB 220;Luftdruckmessung, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;121.17;20180924;20260906;Digitalbarometer PTB 330 (ohne Anzeige, einfach);Luftdruckmessung, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;120.97;20260907;20261217;Digitalbarometer PTB 330 (ohne Anzeige, einfach);Luftdruckmessung, elektr.;eor;
+generiert: 18.12.2026 --  Deutscher Wetterdienst  --

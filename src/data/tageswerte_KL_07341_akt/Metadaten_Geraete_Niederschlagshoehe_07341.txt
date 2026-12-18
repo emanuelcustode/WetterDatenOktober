@@ -1,0 +1,5 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;1;20050715;20100508;PLUVIO;Niederschlagsmenge, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;1;20100513;20180802;PLUVIO;Niederschlagsmenge, elektr.;eor;
+7341;Offenbach-Wetterpark;8.79;50.09;118.64;1;20180803;20261217;rain[e]H3, Wägetechnologie;Niederschlagsmenge, elektr.;eor;
+generiert: 18.12.2026 --  Deutscher Wetterdienst  --
